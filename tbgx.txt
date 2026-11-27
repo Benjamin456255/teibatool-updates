@@ -4,5 +4,5 @@
   "quark": "https://pan.quark.cn/s/b011ac1f322f",
   "baidu": "",
   "xunlei": "",
-  "update_url": "https://cdn.jsdelivr.net/gh/Benjamin456255/teibatool-updates@main/tbgx.txt"
+  "update_url": "https://raw.githack.com/Benjamin456255/teibatool-updates/main/tbgx.txt"
 }

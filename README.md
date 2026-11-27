@@ -15,11 +15,13 @@ https://pan.quark.cn/s/b011ac1f322f
 
 更新配置：
 
-https://cdn.jsdelivr.net/gh/Benjamin456255/teibatool-updates@main/tbgx.txt
+https://raw.githack.com/Benjamin456255/teibatool-updates/main/tbgx.txt
 
-GitHub 原始地址（备用）：
+其他地址：
 
 https://raw.githubusercontent.com/Benjamin456255/teibatool-updates/main/tbgx.txt
+
+https://cdn.jsdelivr.net/gh/Benjamin456255/teibatool-updates@main/tbgx.txt
 
 配置文件使用带引号的键值文本格式，包含 `version`、`notice`、`quark`、
 `baidu`、`xunlei` 和 `update_url`。当前使用已验证的夸克网盘公开分享；
