@@ -15,7 +15,7 @@ https://pan.quark.cn/s/b011ac1f322f
 
 更新配置：
 
-https://raw.githack.com/Benjamin456255/teibatool-updates/main/tbgx.txt
+https://benjamin456255.github.io/teibatool-updates/tbgx.txt
 
 其他地址：
 
